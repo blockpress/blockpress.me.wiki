@@ -21,7 +21,25 @@ The `steem` module contains several templates used for displaying post, comment 
 * [[steem-profile-website]]
 
 ### steem-posts.html
-* to do
+* [[steem_posts]]
+* [[steem_posts_author]]
+* [[steem_posts_permlink]]
+* [[steem_posts_tag]]
+* [[steem_posts_meta]]
+* [[steem_posts_date]]
+* [[steem_posts_thumbnail]]
+* [[steem_posts_img]]
+* [[steem_posts_preview]]
 
 ### steem-post.html
-* to do
+* [[steem-post]]
+* [[steem-post-title]]
+* [[steem-post-meta]]
+* [[steem-post-author]]
+* [[steem-post-date]]
+* [[steem-post-content]]
+* [[steem-post-footer]]
+* [[steem-post-votes]]
+* [[steem-post-comments]]
+* [[steem-post-category]]
+* [[steem-post-permlink]]
