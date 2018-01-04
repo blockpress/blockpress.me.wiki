@@ -1,6 +1,6 @@
-# id="profile-profile-location"
+# `{steem_profile_location}`
 **Applies to:** [[steem-profile.html]]
 
-You may mark one html element in the template with this id. The location of the specified user will be inserted into this element if present. It can also be used as a hook for further styling by the theme creator.
+This placeholder will be replaced with the users location.
 
 Back to [[Full-HTML-template-reference]]
