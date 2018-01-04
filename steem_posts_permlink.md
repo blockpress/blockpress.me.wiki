@@ -4,7 +4,7 @@
 This placeholder will be replaced with the posts permlink whereever it appears in the template.
 
 ## Example 1: Creating a link to the full post
-In this example, we use this placeholder, along with {[[steem_posts_author]]}, to create a link to the full post around the {[[steem_posts_permlink]]}.
+In this example, we use this placeholder, along with {[[steem_posts_author]]}, to create a link to the full post around the {[[steem_posts_title]]}.
 
     <a href="javascript:getSteemPost('{steem_posts_author}','{steem_posts_permlink}');">{steem_posts_title}</a>
 
