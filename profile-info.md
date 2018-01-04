@@ -1,4 +1,4 @@
-# id="profile-name"
+# id="profile-info"
 **Applies to:** [[steem-profile.html]]
 
 A container for meta-data that doesn't do anything more than provide a convenient hook for styling by the theme creator.
