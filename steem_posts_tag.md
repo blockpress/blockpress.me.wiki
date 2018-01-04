@@ -1,5 +1,5 @@
 # `{steem_profile_tag}`
-**Applies to:** [[steem-profile.html]]
+**Applies to:** [[steem-posts.html]]
 
 This placeholder will be replaced with the posts primary tag or category whereever it appears in the template.
 
