@@ -8,3 +8,5 @@
 * [[steem_posts_thumbnail]]
 * [[steem_posts_img]]
 * [[steem_posts_preview]]
+
+Back to [[Full-HTML-template-reference]]
