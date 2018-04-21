@@ -6,7 +6,7 @@ First make a copy of the `config.json` and rename it `local_config.json`. Whilst
 
 # Editing the file...
 
-So a first look at the file might be daunting, especially if you aren't familiar with JSON format. If you are there are some fields that are easy to edit, such as "sitetitle" and "tagline", but others are less obvious:
+So a first look at the file might be daunting, especially if you aren't familiar with [JSON format](https://www.json.org/). If you are there are some fields that are easy to edit, such as "sitetitle" and "tagline", but others are less obvious:
 
     {
       "sitetitle": "Blockpress.me",
@@ -56,8 +56,8 @@ Next we come across the `theme` and `palette` options. Theme controls the layout
 and whilst you can create your own custom themes, BlockPress also comes with four
 built in themes to get you started. These are _metaverse_, _trollfell_, _fluxstate_
 and _amber_. Our naming convention for official themes is fictional and
-mythological places. Our first four come from 'Snow Crash', 'Troll Fell',
-'Shadowrun' and 'The Chronicles of Amber'. We should note that _fluxstate_
+mythological places. Our first four come from '[Snow Crash](https://www.goodreads.com/book/show/830.Snow_Crash)', '[Troll Fell](https://www.goodreads.com/book/show/768424.Troll_Fell)',
+'[Shadowrun](http://www.shadowrun.com/)' and '[The Chronicles of Amber](https://www.goodreads.com/book/show/316876.The_Chronicles_of_Amber)'. We should note that _fluxstate_
 and _amber_ are still under active development and are subject to change.
 
 So far two of our themes, _metaverse_ and _trollfell_ also support palettes,
