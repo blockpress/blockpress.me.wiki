@@ -4,52 +4,52 @@ So you've downloaded blockpress and installed the files in a web directory. You 
 
 First make a copy of the `config.json` and rename it `local_config.json`. Whilst you could just edit the default `config.json`, any changes would be overwritten on upgrade, whereas changes in your `local_config.json` will always be preserved.
 
-# Editting the file...
+# Editing the file...
 
 So a first look at the file might be daunting, especially if you aren't familiar with JSON format. If you are there are some fields that are easy to edit, such as "sitetitle" and "tagline", but others are less obvious:
 
     {
       "sitetitle": "Blockpress.me",
       "tagline":"The CMS with blockchains for its database...",
-    	"palette": "chocorange",
+      "palette": "chocorange",
       "theme": "metaverse",
 
-    	"themeoptions": {
-    		"banner_image": "",
-    		"site_image": ""
-    	},
+      "themeoptions": {
+        "banner_image": "",
+    	"site_image": ""
+      },
 
-    	"modules": ["static","steem"],
+      "modules": ["static","steem"],
 
-    	"firstpage": {"type": "static", "args": ["content/default/welcome_to_blockpress.html"]},
+      "firstpage": {"type": "static", "args": ["content/default/welcome_to_blockpress.html"]},
 
-    	"menu": [
+      "menu": [
         {"label": "Home", "type": "static", "args": "content/default/welcome_to_blockpress.html"},
-    	  {"label": "Anton's Posts", "type": "steem", "args": {"show":"posts", "user":"antonchanning", "tag":"blockpress", "count":10}},
-    	  {"label": "Dana's Posts", "type": "steem", "args": {"show":"posts", "user":"dana-varahi", "tag":"blockpress", "count":10}}
+    	{"label": "Anton's Posts", "type": "steem", "args": {"show":"posts", "user":"antonchanning", "tag":"blockpress", "count":10}},
+    	{"label": "Dana's Posts", "type": "steem", "args": {"show":"posts", "user":"dana-varahi", "tag":"blockpress", "count":10}}
       ],
 
-    	"socialmenu": {
-    		"steemit": "https://steemit.com/trending/blockpress",
-    		"github": "https://github.com/blockpress/blockpress.me",
-    		"linkedin": "",
-    		"twitter": "",
-    		"facebook": "",
-    		"gplus": "",
-    		"stackoverflow": "",
-    		"link_url": "https://blockpress.me",
-    		"email": ""
-    	},
+      "socialmenu": {
+    	"steemit": "https://steemit.com/trending/blockpress",
+    	"github": "https://github.com/blockpress/blockpress.me",
+    	"linkedin": "",
+    	"twitter": "",
+    	"facebook": "",
+    	"gplus": "",
+    	"stackoverflow": "",
+    	"link_url": "https://blockpress.me",
+    	"email": ""
+      },
 
-    	"dateformat": {"locale": "en-US", "options":{ "weekday": "long", "year": "numeric", "month": "long", "day": "numeric" }}
+      "dateformat": {"locale": "en-US", "options":{ "weekday": "long", "year": "numeric", "month": "long", "day": "numeric" }}
     }
 
 # The fields
 ## Site title and tagline
 Let us go through all the fields. `sitetitle` and `tagline` are for the name of the site, plus an optional slogan or phrase. If you don't want a tagline, give it a blank value like this:
 
-    "sitetitle": "Your site title",
-    "tagline":"",
+      "sitetitle": "Your site title",
+      "tagline":"",
 
 ## Theme and palette
 Next we come across the `theme` and `palette` options. Theme controls the layout,
@@ -68,31 +68,31 @@ for official palettes is themed on desserts and icecream flavours.
 
 If you chose a theme that supports palettes:
 
-    "palette": "vanilla",
-    "theme": "trollfell",
+      "palette": "vanilla",
+      "theme": "trollfell",
 
 If you chose a theme that has a built in palette:
 
-    "palette": "",
-    "theme": "fluxstate",
+      "palette": "",
+      "theme": "fluxstate",
 
 ## Theme options
 Some themes will display a banner image and/or a site image if you provide
 a valid url for the images you want to use.
 
-    	"themeoptions": {
-    		"banner_image": "https://steemit-production-imageproxy-upload.s3.amazonaws.com/DQmUgGiwvvq39ig4UbY1GXYNboTjQtS4QiRiy5kEPanu4KZ",
-    		"site_image": "https://anton.blockpress.me/theme/anton/img/anton.jpg"
-    	},
+      "themeoptions": {
+        "banner_image": "https://steemit-production-imageproxy-upload.s3.amazonaws.com/DQmUgGiwvvq39ig4UbY1GXYNboTjQtS4QiRiy5kEPanu4KZ",
+        "site_image": "https://anton.blockpress.me/theme/anton/img/anton.jpg"
+      },
 
 ## Modules
 Any modules you use on your site should be listed in this array. This includes
 custom modules that you create yourself. If you do not intend to use a module,
 it is best not to list it here as all modules listed will be loaded.
 
-    	"modules": ["static","steem"],
+      "modules": ["static","steem"],
 
-If you want to load some static content as one of your pages yu will need the
+If you want to load some static content as one of your pages you will need the
 `static` module. If you plan to pull content from the steem blockchain, you will
 need the `steem` module. BlockPress also comes with a third built in  module,
 `link`. You will need to add this one if you want one of your menu items to take you
@@ -103,15 +103,14 @@ BlockPress will not load any content when the page first loads unless you
 instruct it to. You do that by providing an object value to the `firstpage`
 property.
 
-
-    	"firstpage": {"type": "static", "args": ["content/default/welcome_to_blockpress.html"]},
+      "firstpage": {"type": "static", "args": ["content/default/welcome_to_blockpress.html"]},
 
 These same style objects appear in the menu array, only with the addition of a label:
 
-    	"menu": [
+      "menu": [
         {"label": "Home", "type": "static", "args": "content/default/welcome_to_blockpress.html"},
-    	  {"label": "Anton's Posts", "type": "steem", "args": {"show":"posts", "user":"antonchanning", "tag":"blockpress", "count":10}},
-    	  {"label": "Dana's Posts", "type": "steem", "args": {"show":"posts", "user":"dana-varahi", "tag":"blockpress", "count":10}}
+        {"label": "Anton's Posts", "type": "steem", "args": {"show":"posts", "user":"antonchanning", "tag":"blockpress", "count":10}},
+        {"label": "Dana's Posts", "type": "steem", "args": {"show":"posts", "user":"dana-varahi", "tag":"blockpress", "count":10}}
       ],
 
 ### Anatomy of a content object:
@@ -140,7 +139,7 @@ wish to load.
 Most of the themes support the concept of a social menu. Define relevant links
 to profiles, groups and pages on various social media platforms related to the
 content of your site, and they will appear in the social menu part of the theme
-you used. Often in the footer or side bar. 
+you used. Often in the footer or side bar.
 
 ## Date format
 Defines how dates are displayed on your site.
