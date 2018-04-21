@@ -53,10 +53,10 @@ Let us go through all the fields. `sitetitle` and `tagline` are for the name of 
 
 ## Theme and palette
 Next we come across the `theme` and `palette` options. Theme controls the layout,
-and whilst you can create your own custom themes, BlockPress also comes with four
+and whilst you can [[create your own custom themes|Theme-creation-tutorial]], BlockPress also comes with four
 built in themes to get you started. These are _metaverse_, _trollfell_, _fluxstate_
-and _amber_. Our naming convention for official themes is fictional and
-mythological places. Our first four come from '[Snow Crash](https://www.goodreads.com/book/show/830.Snow_Crash)', '[Troll Fell](https://www.goodreads.com/book/show/768424.Troll_Fell)',
+and _amber_. Our naming convention for official themes is __fictional and
+mythological places__. Our first four come from '[Snow Crash](https://www.goodreads.com/book/show/830.Snow_Crash)', '[Troll Fell](https://www.goodreads.com/book/show/768424.Troll_Fell)',
 '[Shadowrun](http://www.shadowrun.com/)' and '[The Chronicles of Amber](https://www.goodreads.com/book/show/316876.The_Chronicles_of_Amber)'. We should note that _fluxstate_
 and _amber_ are still under active development and are subject to change.
 
@@ -64,7 +64,7 @@ So far two of our themes, _metaverse_ and _trollfell_ also support palettes,
 which is to say the same layout can combine with a range of colour combinations.
 Whilst you can also create your own palettes, BlockPress comes with four predefined palettes that you can use with these themes. The names of the predefined palettes
 are _cherrypie_, _chocorange_, _pumpkinpie_ and _vanilla_. Our naming convention
-for official palettes is themed on desserts and icecream flavours.
+for official palettes is themed on __desserts and sweets__.
 
 If you chose a theme that supports palettes:
 
@@ -121,7 +121,7 @@ These same style objects appear in the menu array, only with the addition of a l
 The `static` module accepts a single argument, a string with the relative path
 to the content file you want it to load. Whilst this will likely be a `html` file,
 it will in fact not be a complete html file, as it will only define those tags
-that are to appear inside the `<div id="contentArea"></div>`.
+that are to appear inside the `<div id="contentArea"></div>`([[see contentArea reference|contentArea]]).
 
 The `steem` module is a bit more complex and has its own properties:
 * `show` Type of steem content you want to display. Valid values include `profile`,
