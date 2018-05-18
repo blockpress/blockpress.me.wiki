@@ -13,3 +13,4 @@ The `steem` module contains several templates used for displaying post, comment 
 * [[steem-profile.html]]
 * [[steem-posts.html]]
 * [[steem-post.html]]
+* [[steem-comments.html]]
