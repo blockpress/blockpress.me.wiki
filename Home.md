@@ -15,7 +15,7 @@ In addition to a selection of bundled themes, Blockpress allows you to create yo
 
 BlockPress supports colour palettes that are compatible with our themes. You can create your own colour palette. If you wan tit to work with blockPress themes make sure to follow palette creation tutorial. 
 
-*[[Palette creation tutorial]].
+* [[Palette creation tutorial]].
 
 # Module creation.
 If you are a developer you might be interested to learn how you can develop custom modules. We will be writing documentation on what you need to know to do that, before the first fully functional download is made available.
