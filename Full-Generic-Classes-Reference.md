@@ -1,12 +1,12 @@
 # List of Current Generic classes
 
-* Enclosure Classes
-* Pattern Classes
-* Button Classes
-* Box Shadow Classes
-* Menu Classes
+* [[Enclosure Classes]]
+* [[Pattern Classes]]
+* [[Button Classes]]
+* [[Box Shadow Classes]]
+* [[Menu Classes]]
 
-## Eclosure Classes
+## Enclosure Classes
 These classes are used to define background, font, text shadow and border colours of an element and can be applied to elements such as headers, sidebars footers or document body. 
 
 When combined with HTML tag, eg. '.enclosure1 h1{}', they can also give specific styles to these tags.
