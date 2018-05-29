@@ -1,3 +1,7 @@
+![cherrypie colour strip](https://github.com/blockpress/blockpress.me/blob/7271bdeed491f5afa603a388d8ff2c1d837232b5/wiki/cherrypie.png)
+
+# Colour List
+
 * plum:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#5d2534&nbsp;&nbsp;&nbsp;RGB   93, 37, 52
 * red:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#bd0e3b&nbsp;&nbsp;&nbsp;RGB   189, 14, 59
 * purple:&nbsp;&nbsp;&nbsp;#a06775&nbsp;&nbsp;&nbsp;RGB   160, 103, 117
