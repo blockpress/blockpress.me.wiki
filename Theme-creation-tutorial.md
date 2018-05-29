@@ -4,13 +4,13 @@ A theme consists of three main files (CSS, HTML and javascript).  It also includ
 First, create your theme a folder in the `theme` directory. The name of this folder is effectively the name of your theme, and you will reference this folder name in the config file to tell the site which theme to load. If your theme has any embedded images it is customary to create an `img` folder inside the theme. You may create similar folders for other kinds of theme related resources.
 
 ## Create the HTML template file.
-All themes need a base template file. This has to be called `yourtheme'sname'.html` It might be easiest to copy an example from one of the other themes and edit it from there. See the [[Full HTML template reference]] for further details.
+All themes need a base template file. This has to be called yourtheme.html It might be easiest to copy an example from one of the other themes and edit it from there. See the [[Full HTML template reference]] for further details.
 
 ## Create the CSS file.
-The CSS file needs to be called `yourtheme'sname.css`. You can start from scratch, but it might be easier to copy and modify an existing themes CSS file. BlockPress supports colour palettes for its themes, which are stored separately and defined in their own CSS files. If you want your theme to be compatible with the existing palettes, do not include colour specifications in your CSS.
+The CSS file needs to be called yourtheme.css. You can start from scratch, but it might be easier to copy and modify an existing themes CSS file. BlockPress supports colour palettes for its themes, which are stored separately and defined in their own CSS files. If you want your theme to be compatible with the existing palettes, do not include colour specifications in your CSS.
 
 ## Javascript file
-The javascript file needs to be called `yourtheme'sname.js`. You only need to create this file if you are going to add your own scripts to the theme. 
+The javascript file needs to be called yourtheme.js. You only need to create this file if you are going to add your own scripts to the theme. 
 
 ## Module templates files
 
