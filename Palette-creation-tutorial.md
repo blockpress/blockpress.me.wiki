@@ -23,9 +23,7 @@ This section can include both classes and id's and its function is to overwrite 
 
 # Palette Implementation
 
-Once you edited the palette file you want to see how it looks and tweak it. To do this you have to implement it first. Type its name inside the quotation marks under 'palette' section of your local config file. It's positioned third from the top, right under 'tagline'. Now your palette is ready to preview, but it isn't fully implemented yet.
-
-To do so you need to go to your theme folder, open your theme html template and add generic classes to different elements such as #contentArea dv, the header etc. You can further define styles by adding the classes to module templates. 
+Once you edited the palette file you want to see how it looks and tweak it. To do this you have to implement it first. Type its name inside the quotation marks under 'palette' section of your local config file. It's positioned third from the top, right under 'tagline'. Now your palette is ready to preview.
 
 # Tweaking your Palette
 
