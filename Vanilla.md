@@ -5,7 +5,7 @@
 * latte:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#beb19f&nbsp;&nbsp;&nbsp;RGB 190, 177, 159
 * grey vanilla:&nbsp;#ded1bf&nbsp;&nbsp;&nbsp;RGB 222, 209, 191
 * pink vanilla:&nbsp;#eee1cf&nbsp;&nbsp;&nbsp;RGB 238, 225, 207
-* vanilla:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#fcf4e9&nbsp;&nbsp;&nbsp;&nbsp;RGB 252, 244, 233
+* vanilla:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#fcf4e9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RGB 252, 244, 233
 * black:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#1e251d&nbsp;&nbsp;&nbsp;RGB 30, 37, 29
 * dark grey:&nbsp;&nbsp;&nbsp;&nbsp;#28281e&nbsp;&nbsp;&nbsp;RGB 40, 40, 30
 * grey:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#3c3c32&nbsp;&nbsp;&nbsp;RGB 60, 60, 50
