@@ -14,7 +14,7 @@ The javascript file needs to be called `yourtheme'sname.js`. You only need to cr
 
 ## Module templates files
 
-Many of BlockPress themes include additional module specific files that overwrite the module templates. These need to have the same names as the default templates but they have to be stored in your own theme folder. You can find the default templates in the 'module' folder. Currently, BlockPress has only one module for Steem. The Steem module templets include the following: steem-profile.html, steem-posts.html and steem-post.html and steem-comments.html. The easiest way is to copy them into your theme's folder and edit their contents. 
+Many of BlockPress themes include additional module specific files that overwrite the module templates. These need to have the same names as the default templates but they have to be stored in your own theme folder. You can find the default templates in the 'module' folder. Currently, only the steem module uses templates. These include steem-profile.html, steem-posts.html, steem-post.html and steem-comments.html. The easiest way is to copy them into your theme's folder and edit their contents. 
 
 # Full HTML template reference
 Your html template will be used to replace the contents of the HTML `body` tag on the page. Various reserved blockpress `id` values mark not just standard theme elements, but also where javascript can modify contents. These include:
