@@ -1,6 +1,6 @@
 # Colour List
 
-![pumpkinpie colour strip](https://github.com/blockpress/blockpress.me/blob/7271bdeed491f5afa603a388d8ff2c1d837232b5/wiki/pumpkinpie.png)
+![pumpkinpie colour strip](https://github.com/blockpress/blockpress.me/blob/b270dd10b2fb8883908d2c25bd692a04e7a8a170/wiki/pumpkinpie.png)
 
 * liquorice:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#2B1234&nbsp;&nbsp;RGB 43, 18, 52
 * lavender:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#773090&nbsp;&nbsp;&nbsp;RGB 119, 48, 144
