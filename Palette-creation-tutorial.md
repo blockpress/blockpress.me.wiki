@@ -7,11 +7,11 @@ Note that palettes do not include styles such as font types, sizes, positioning,
 Each BlockPress palette is structured in a  similar way. This section describes this structure. 
 
 ## Colour list
-At the top of the file, there is a list of included colours together with their hexadecimal and rgb values. This section is helpful when you are editing and debugging your palette. It does not include any CSS and it's commented out. RGB values are useful when defining gradient and opacity. Do not forget to replace them when you are editing existing palette. This section should include all colours used in the palette, you can add and subtract from it as you edit to keep it up to date.
+At the top of the file, there is a list of included colours together with their hexadecimal and RGB values. This section is helpful when you are editing and debugging your palette. It does not include any CSS and it's commented out. RGB values are useful when defining gradient and opacity. Do not forget to replace them when you are editing existing palette. This section should include all colours used in the palette, you can add and subtract from it as you edit to keep it up to date.
 
 ## HTML Classes
 
-Next comes a list of standard HTML classes. It's good to define them even if you plan to overwrite them with more specific classes and id's. 
+Next comes a list of standard HTML classes. It's good to define them even if you plan to overwrite them with more specific classes and ids. 
 
 ## Generic Classes
 
@@ -29,4 +29,4 @@ Once you edited the palette file you want to see how it looks and tweak it. To d
 
 Once you preview your palette you might notice that some elements do not look so good. Perhaps the link colours blend too much with a background of the banner image, or you text shadows look bad on some of the headers. If the issue is with a particular instance of the generic class, it is best to fix it using ids. This way you are decreasing a likelihood of a conflict with styles when your palette is being implemented with another theme.
 
-If you created a palette for personal use only you are ready to go. If you want it to be compatible with other BlockPress themes you will need to test it with each one individually to ensure compatibility. We implemented generic classes to make this step easier so hopefully, you will not need to change much if anythig at all.
+If you created a palette for personal use only you are ready to go. If you want it to be compatible with other BlockPress themes you will need to test it with each one individually to ensure compatibility. We implemented generic classes to make this step easier so hopefully, you will not need to change much if anything at all.
