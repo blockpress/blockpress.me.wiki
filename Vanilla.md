@@ -8,6 +8,6 @@
 * vanilla:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#fcf4e9   RGB 252, 244, 233
 * black:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#1e251d   RGB 30, 37, 29
 * dark grey:&nbsp;&nbsp;&nbsp;&nbsp;#28281e   RGB 40, 40, 30
-* grey:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#3c3c32   RGB 60, 60, 50
+* grey:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#3c3c32   RGB 60, 60, 50
 * dark gold:&nbsp;&nbsp;&nbsp;&nbsp;#504628   RGB 80, 70, 40
-* light gold:&nbsp;&nbsp;&nbsp;#96834c   RGB 150, 131, 76
+* light gold:&nbsp;&nbsp;&nbsp;&nbsp;#96834c   RGB 150, 131, 76
