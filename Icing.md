@@ -5,8 +5,8 @@
 * pale blue:&nbsp;&nbsp;#eeeef5&nbsp;&nbsp;RGB 238, 238, 245
 * pale grey:&nbsp;&nbsp;#dcdddf&nbsp;&nbsp;RGB 220, 221, 223
 * blue grey:&nbsp;&nbsp;#cccdda&nbsp;&nbsp;RGB  204, 205, 218
-* grey:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#a2a2a7&nbsp;&nbsp;RGB 162, 162, 167
-* blue:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#898ba3&nbsp;&nbsp;RGB 137, 139, 163
+* grey:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#a2a2a7&nbsp;&nbsp;RGB 162, 162, 167
+* blue:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#898ba3&nbsp;&nbsp;RGB 137, 139, 163
 * dark blue:&nbsp;&nbsp;#6c6e89&nbsp;&nbsp;RGB 108, 110, 137
 
 # Screenshots
