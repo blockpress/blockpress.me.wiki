@@ -1,4 +1,4 @@
-* liquorice:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#2B1234&nbsp;&nbsp;&nbsp;RGB 43, 18, 52
+* liquorice:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#2B1234&nbsp;&nbsp;RGB 43, 18, 52
 * lavender:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#773090&nbsp;&nbsp;&nbsp;RGB 119, 48, 144
 * blue:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#1581D6&nbsp;&nbsp;&nbsp;RGB 21, 129, 214
 * dark green:&nbsp;&nbsp;&nbsp;&nbsp;#1E9B1E&nbsp;&nbsp;&nbsp;RGB 30, 155, 30
