@@ -6,5 +6,5 @@
 * pink:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#D615A7&nbsp;&nbsp;&nbsp;  RGB 214, 21, 167
 * red:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#D61544&nbsp;&nbsp;&nbsp;  RGB 214, 21, 68
 * orange:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#D66415&nbsp;&nbsp;&nbsp;  RGB 214, 100, 21
-* yellow:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#F8E311&nbsp;&nbsp;&nbsp;  RGB 248, 227, 17
+* yellow:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#F8E311&nbsp;&nbsp;&nbsp;  RGB 248, 227, 17
 * white-moss:&nbsp;&nbsp;#DEF9DE&nbsp;&nbsp;&nbsp;  RGB 222, 249, 222
