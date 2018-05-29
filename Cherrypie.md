@@ -1,7 +1,7 @@
-* plum:&nbsp;&nbsp;&nbsp;#5d2534&nbsp;&nbsp;RGB   93, 37, 52
-* red:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#bd0e3b&nbsp;&nbsp;RGB   189, 14, 59
-* purple:&nbsp;#a06775&nbsp;&nbsp;RGB   160, 103, 117
-* pink:&nbsp;&nbsp;&nbsp;&nbsp;#d21f65&nbsp;&nbsp;RGB   210, 31, 101
-* brown:&nbsp;&nbsp;#9d8c8e&nbsp;&nbsp;RGB   157, 140, 142
-* cream:&nbsp;&nbsp;#d7c7c3&nbsp;&nbsp;RGB   215, 199, 195
-* white:&nbsp;&nbsp;&nbsp;#eadfdc&nbsp;&nbsp;RGB   234, 223, 220 
+* plum:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#5d2534&nbsp;&nbsp;&nbsp;RGB   93, 37, 52
+* red:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#bd0e3b&nbsp;&nbsp;&nbsp;RGB   189, 14, 59
+* purple:&nbsp;&nbsp;&nbsp;#a06775&nbsp;&nbsp;&nbsp;RGB   160, 103, 117
+* pink:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#d21f65&nbsp;&nbsp;&nbsp;RGB   210, 31, 101
+* brown:&nbsp;&nbsp;&nbsp;&nbsp;#9d8c8e&nbsp;&nbsp;&nbsp;RGB   157, 140, 142
+* cream:&nbsp;&nbsp;&nbsp;&nbsp;#d7c7c3&nbsp;&nbsp;&nbsp;RGB   215, 199, 195
+* white:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#eadfdc&nbsp;&nbsp;&nbsp;RGB   234, 223, 220 
