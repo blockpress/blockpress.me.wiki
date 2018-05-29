@@ -9,4 +9,4 @@ BlockPress supports colour palettes. We make sure that all our palettes are comp
 * [[Icing]]
 * [[Chocorange]]
 * [[Cherrypie]]
-![palette colour strip](![cherrypie.png](https://cdn.steemitimages.com/DQmQtVD9m3NP3afV4GXZ2MbTeppLvCkNVVz5WqwYcpzFkUP/cherrypie.png))
+![](![cherrypie.png](https://cdn.steemitimages.com/DQmQtVD9m3NP3afV4GXZ2MbTeppLvCkNVVz5WqwYcpzFkUP/cherrypie.png))
