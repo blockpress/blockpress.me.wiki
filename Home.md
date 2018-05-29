@@ -13,7 +13,7 @@ In addition to a selection of bundled themes, Blockpress allows you to create yo
 
 # Palette creation.
 
-BlockPress supports [colour palettes](https://github.com/blockpress/blockpress.me/wiki/BlockPress-colour-Palettes) that are compatible with our themes. You can create your own colour palette. If you want it to work with BlockPress themes make sure to follow [[Palette creation tutorial]]. 
+BlockPress supports [colour palettes](https://github.com/blockpress/blockpress.me/wiki/BlockPress-colour-Palettes) that are compatible with our themes. You can create your own colour palette. If you want it to work with BlockPress themes make sure to follow our:
 
 * [[Palette creation tutorial]].
 
