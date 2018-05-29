@@ -1,3 +1,5 @@
+![](wiki/vanilla.png)
+
 * latte:          #beb19f   
 RGB 190, 177, 159
 * grey vanilla:   #ded1bf   
