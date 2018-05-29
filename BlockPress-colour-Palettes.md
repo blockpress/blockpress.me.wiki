@@ -2,30 +2,30 @@ BlockPress supports colour palettes. We make sure that all our palettes are comp
 
 # List of Current Palettes 
 
-* [[Vanilla]]
+## [[Vanilla]]
 
 ![vanilla colour strip](https://github.com/blockpress/blockpress.me/blob/7271bdeed491f5afa603a388d8ff2c1d837232b5/wiki/vanilla.png)
 
-* [[Pumpkinpie]]
+## [[Pumpkinpie]]
 
 ![pumpkinpie colour strip](https://github.com/blockpress/blockpress.me/blob/7271bdeed491f5afa603a388d8ff2c1d837232b5/wiki/pumpkinpie.png)
 
-* [[Pistachiocream]]
+## [[Pistachiocream]]
 
 ![pistachiocream colour strip](https://github.com/blockpress/blockpress.me/blob/7271bdeed491f5afa603a388d8ff2c1d837232b5/wiki/pistachiocream.png)
 
-* [[Liquorice]]
+## [[Liquorice]]
 
 ![liquorice colour strip](https://github.com/blockpress/blockpress.me/blob/7271bdeed491f5afa603a388d8ff2c1d837232b5/wiki/liquorice.png)
 
-* [[Icing]]
+## [[Icing]]
 
 ![icing colour strip](https://github.com/blockpress/blockpress.me/blob/7271bdeed491f5afa603a388d8ff2c1d837232b5/wiki/icing.png)
 
-* [[Chocorange]]
+## [[Chocorange]]
 
 ![chocorange colour strip](https://github.com/blockpress/blockpress.me/blob/7271bdeed491f5afa603a388d8ff2c1d837232b5/wiki/chocorange.png)
 
-* [[Cherrypie]]
+## [[Cherrypie]]
 
 ![cherrypie colour strip](https://github.com/blockpress/blockpress.me/blob/7271bdeed491f5afa603a388d8ff2c1d837232b5/wiki/cherrypie.png)
