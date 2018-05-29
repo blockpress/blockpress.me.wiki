@@ -28,4 +28,4 @@
 
 ![cherrypie and trollfell](https://github.com/blockpress/blockpress.me/blob/7271bdeed491f5afa603a388d8ff2c1d837232b5/wiki/cherrypie-trollfell.png)
 
-See the full list of [[BlockPress colour Palettes]].
+### Full list of [[BlockPress colour Palettes]].
