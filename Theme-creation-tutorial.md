@@ -20,7 +20,7 @@ If you are going to use BlockPress colour palettes you will need to assign [gene
 
 
 # Full HTML template reference
-Your html template will be used to replace the contents of the HTML `body` tag on the page. Various reserved blockpress `id` values mark not just standard theme elements, but also where javascript can modify contents. These include:
+Your html template will be used to replace the contents of the HTML `body` tag on the page. Various reserved BlockPress `id` values mark not just standard theme elements, but also where javascript can modify contents. These include:
 * [[sitetitle]]
 * [[tagline]]
 * [[menuArea]]
