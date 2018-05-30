@@ -1,4 +1,4 @@
-Welcome to the [[blockpress.me]] wiki!
+Welcome to the [[BlockPress]] wiki!
 
 Here you can find documentation on [[Installation]] [configuration](https://github.com/blockpress/blockpress.me/wiki/Configuration-tutorial) and [[Styling]] BlockPress.
 
