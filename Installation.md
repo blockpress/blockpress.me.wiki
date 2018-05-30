@@ -1,0 +1,1 @@
+To install the alpha version of blockpress, click the 'Clone or download' button, then select 'Download ZIP'. Extract the files and copy the contents of the 'code' directory to your chosen web directory. Copy config.json to local_config.json and edit the latter to create your personalised site settings. 
