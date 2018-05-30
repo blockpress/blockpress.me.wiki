@@ -1,13 +1,13 @@
 Welcome to the [[blockpress.me]] wiki!
 
-Here you can find documentation on [[Installation]] [configuration](https://github.com/blockpress/blockpress.me/wiki/Configuration-tutorial) and [[Styling]] blockpress.
+Here you can find documentation on [[Installation]] [configuration](https://github.com/blockpress/blockpress.me/wiki/Configuration-tutorial) and [[Styling]] BlockPress.
 
 # Creating a custom config file.
 You can now create your own custom config file.
 * [[Configuration tutorial]].
 
 # Theme creation.
-In addition to a selection of bundled themes, Blockpress allows you to create your own theme with templates and CSS. Read our:
+In addition to a selection of bundled themes, BlockPress allows you to create your own theme with templates and CSS. Read our:
 * [[Theme creation tutorial]].
 * [[Full HTML template reference]].
 
