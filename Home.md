@@ -2,7 +2,7 @@
 
 Welcome to the [[BlockPress]] wiki!
 
-Here you can find documentation on [[Installation]] [configuration](https://github.com/blockpress/blockpress.me/wiki/Configuration-tutorial) and [[Styling]] BlockPress. 
+Here you can find documentation on [[installation|Installation]], [configuration](https://github.com/blockpress/blockpress.me/wiki/Configuration-tutorial) and [[styling|Styling]] BlockPress. 
 
 We hope that you will enjoy using BlockPress as much as we enjoy creating it. Perhaps you will feel inspired to join us and have some fun making new themes, palettes and modules. Browse through our pages to learn more.
 
