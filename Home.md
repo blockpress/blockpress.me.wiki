@@ -1,21 +1,31 @@
+![BlockPress logo 128px](https://github.com/blockpress/blockpress.me/blob/a64e7455f1919ec15f6e4b33e321d3532bbcd712/wiki/BP-logo-128px.png)
+
 Welcome to the [[BlockPress]] wiki!
 
-Here you can find documentation on [[Installation]] [configuration](https://github.com/blockpress/blockpress.me/wiki/Configuration-tutorial) and [[Styling]] BlockPress.
+Here you can find documentation on [[Installation]] [configuration](https://github.com/blockpress/blockpress.me/wiki/Configuration-tutorial) and [[Styling]] BlockPress. 
 
-# Creating a custom config file.
-You can now create your own custom config file.
+We hope that you will enjoy using BlockPress as much as we enjoy creating it. Perhaps you will feel inspired to join us and have some fun making new themes, palettes and modules. Browse through our pages to learn more.
+
+
+# Installation
+
+In this section, you will learn how to download and install BlockPress on your website. 
+
+* [[Installation]]
+
+# Configuration.
+
+Once you installed BlockPress you will need to configure it.
+
 * [[Configuration tutorial]].
 
-# Theme creation.
-In addition to a selection of bundled themes, BlockPress allows you to create your own theme with templates and CSS. Read our:
-* [[Theme creation tutorial]].
-* [[Full HTML template reference]].
+# Styling
 
-# Palette creation.
+Once you are done configuring you will want to style. In this section, you will be able to view our existing themes and palettes as well as learn how to create your own.
 
-BlockPress supports [colour palettes](https://github.com/blockpress/blockpress.me/wiki/Colour-palettes) that are compatible with our themes. You can create your own colour palette. If you want it to work with BlockPress themes make sure to follow our:
-
-* [[Palette creation tutorial]].
+* [[Styling]]
 
 # Module creation.
-If you are a developer you might be interested to learn how you can develop custom modules. We will be writing documentation on what you need to know to do that before the first fully functional download is made available.
+
+If you are a developer you might be interested to learn how you can develop custom modules. We will be writing documentation on what you need to know to do that before the first fully functional download is made available. We are working on it so please bear with us!
+
