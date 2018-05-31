@@ -29,3 +29,8 @@ Once you are done configuring you will want to style. In this section, you will 
 
 If you are a developer you might be interested to learn how you can develop custom modules. We will be writing documentation on what you need to know to do that before the first fully functional download is made available. We are working on it so please bear with us!
 
+# Logo
+
+This page contains our logo png files ranging from 16px to 4000px. You can also read about the inspiration for the logo and its meaning. 
+
+* [[Logo]]
