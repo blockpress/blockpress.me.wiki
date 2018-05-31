@@ -1,1 +1,1 @@
-[[Home]] ~  [[Theme creation tutorial]] ~ [[Full HTML template reference]]
+[[Home]] ~  [[Install|Installation]] ~  [[Configure|Configuration-tutorial]] ~  [[Style|Styling]]
