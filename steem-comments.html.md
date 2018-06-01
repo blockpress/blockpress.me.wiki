@@ -6,4 +6,9 @@
 * [[steem_posts_date]]
 * [[steem-comments]]
 
+# Ids
+
+* [[steem_comment_permlink]]
+* [[steem_comment_permlink_comments]]
+
 Back to [[Full-HTML-template-reference]]
