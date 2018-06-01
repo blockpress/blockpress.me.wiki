@@ -1,6 +1,6 @@
 # id="{steem_comment_permlink}"
 
-**Applies to:** [[steem comments.html]]
+**Applies to:** [[steem-comment.html]]
 
 This id contains a placeholder {steem_comment_permlink} which gets replaced with steem comment id. 
 
