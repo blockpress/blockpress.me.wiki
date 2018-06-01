@@ -8,3 +8,5 @@ Their function is to make it easier for themes and palettes to work together and
 * enclosure1
 * enclosure2
 * enclosure3
+
+Back to [[Full generic classes reference]]
