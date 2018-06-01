@@ -6,3 +6,4 @@
 * [[steem_posts_date]]
 * [[steem-comments]]
 
+Back to [[Full-HTML-template-reference]]
