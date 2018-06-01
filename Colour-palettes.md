@@ -29,3 +29,5 @@ BlockPress supports colour palettes. We make sure that all our palettes are comp
 ## [[Vanilla]]
 
 ![vanilla colour strip](https://github.com/blockpress/blockpress.me/blob/7271bdeed491f5afa603a388d8ff2c1d837232b5/wiki/vanilla.png)
+
+Back to [[Styling]]
