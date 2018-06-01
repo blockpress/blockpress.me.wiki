@@ -6,3 +6,4 @@ A possible use of menu classes is to differentiate styles of text from icon menu
 * menu1
 * menu2
 
+Back to [[Full generic classes reference]]
