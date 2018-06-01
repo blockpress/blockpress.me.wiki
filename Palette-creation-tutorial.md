@@ -30,3 +30,5 @@ Once you edited the palette file you want to see how it looks and tweak it. To d
 Once you preview your palette you might notice that some elements do not look so good. Perhaps the link colours blend too much with a background of the banner image, or you text shadows look bad on some of the headers. If the issue is with a particular instance of the generic class, it is best to fix it using ids. This way you are decreasing a likelihood of a conflict with styles when your palette is being implemented with another theme.
 
 If you created a palette for personal use only you are ready to go. If you want it to be compatible with other BlockPress themes you will need to test it with each one individually to ensure compatibility. We implemented generic classes to make this step easier so hopefully, you will not need to change much if anything at all.
+
+Back to [[Styling]]
