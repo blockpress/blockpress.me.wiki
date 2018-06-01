@@ -25,3 +25,5 @@ Your html template will be used to replace the contents of the HTML `body` tag o
 * [[tagline]]
 * [[menuArea]]
 * [[contentArea]]
+
+Back to [[Styling]]
