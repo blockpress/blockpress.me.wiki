@@ -1,10 +1,10 @@
 # List of Current Generic classes
 
-* [[Enclosure Classes]]
-* [[Pattern Classes]]
-* [[Button Classes]]
-* [[Box Shadow Classes]]
-* [[Menu Classes]]
+* [[Enclosure classes]]
+* [[Pattern classes]]
+* [[Button classes]]
+* [[Box shadow classes]]
+* [[Menu classes]]
 
 ## Enclosure Classes
 These classes are used to define background, font, text shadow and border colours of an element and can be applied to elements such as headers, sidebars footers or document body. 
