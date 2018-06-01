@@ -1,6 +1,6 @@
 # class="steem_comment_author"
 
-**Applies to:** [[steem comments.html]]
+**Applies to:** [[steem-comment.html]]
 
 This class applies to a span element containing a placeholder {steem_comment_author} which, with use of javascript, displays comment author's name. 
 
