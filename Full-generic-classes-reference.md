@@ -1,4 +1,4 @@
-# List of Current Generic classes
+# List of current generic classes
 
 * [[Enclosure classes]]
 * [[Pattern classes]]
