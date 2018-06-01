@@ -25,3 +25,5 @@ We decided to separate box shadow styles from enclosures so that theme creators 
 ## Menu classes
 
 These classes allow the theme creator to individually style navigational elements as well as lists containing multiple links taking the user offsite, such as a social menu.
+
+Back to [[Styling]]
