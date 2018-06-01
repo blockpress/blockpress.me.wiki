@@ -1,6 +1,6 @@
 # id="{steem_comment_permlink}_comments"
 
-**Applies to:** [[steem comments.html]]
+**Applies to:** [[steem-comment.html]]
 
 This id applies to a div element into which comment replies are loaded. 
 
