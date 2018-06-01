@@ -1,6 +1,6 @@
 # class="steem_comment_meta"
 
-**Applies to:** [[steem comments.html]]
+**Applies to:** [[steem-comment.html]]
 
 This class applies to a div element containing information about the date and author of the comment. It allows giving meta a consistent style.
 
