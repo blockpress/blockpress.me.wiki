@@ -7,4 +7,4 @@ To install, first download either the `zip` or `tag.gz` download listed on this 
 * [BlockPress-0.0.1-alpha.tar.gz](https://github.com/blockpress/blockpress.me/raw/master/downloads/BlockPress-0.0.1-alpha.tar.gz)
 
 ## Install
-Extract the archive and place the contents in your intended web folder. You can now configure your site.
+Extract the archive and place the contents in your intended web folder. You can now [[configure your site|Configuration-tutorial]].
