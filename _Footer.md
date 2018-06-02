@@ -1,1 +1,1 @@
-[[Home]] ~  [[Install|Installation]] ~  [[Configure|Configuration-tutorial]] ~  [[Style|Styling]]
+[[Home]] ~  [[Install|Installation]] ~  [[Configure|Configuration-tutorial]] ~  [[Styling]] ~ [[Modules]]
