@@ -27,7 +27,9 @@ Once you are done configuring you will want to style. In this section, you will 
 
 # Module creation.
 
-If you are a developer you might be interested to learn how you can develop custom modules. We will be writing documentation on what you need to know to do that before the first fully functional download is made available. We are working on it so please bear with us!
+If you are a developer you might be interested to learn how you can develop custom modules. 
+
+* [[Modules]]
 
 # Logo
 
