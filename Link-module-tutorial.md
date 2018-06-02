@@ -26,3 +26,6 @@ The function inside our `wikipedia` example might look something like this:
         var page_name = args.replace(/\s/g,"_");
         return "https://en.wikipedia.org/wiki/"+page_name;
     }
+
+
+[[Back to Modules page|Modules]]
