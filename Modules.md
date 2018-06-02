@@ -1,6 +1,6 @@
 BlockPress currently includes three modules, one link module and two content modules. These are link, static and steem.
 
-# Links modules
+# Link modules
 The `link` module is the simplest and allows a link to any url to be added to the main menu. The bundled link module allows a any url to be specified. You may want to build a custom link module for more specific kinds of link. For example, you want to create a `wikipedia` module so that you can just pass in a page name and the correct url is generated automatically. Link modules are the simplest kind of module to create.
 
 * [[link module]]
