@@ -5,4 +5,4 @@ You may mark one html element in the template with this id. The element will hav
 
 Other profile information may or may not display on top of this background, as defined in the html template and corresponding css of the theme. 
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
