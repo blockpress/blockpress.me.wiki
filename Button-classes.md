@@ -4,4 +4,4 @@ Button classes can be used with any element that acts like a button and do not h
 * button1
 * button2
 
-Back to [[Full generic classes reference]]
+Back to [[Developer reference]].
