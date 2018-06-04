@@ -3,4 +3,4 @@
 
 This placeholder will be replaced with the users location.
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
