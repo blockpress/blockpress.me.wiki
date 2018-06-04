@@ -12,4 +12,4 @@ Which for a given post will be rendered as:
 
     <a href="javascript:getSteemPost('antonchanning','blockpress-can-load-a-stream-of-posts-module-loading-bug-fix');">Blockpress: Can load a stream of posts + module loading bug fix</a>
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
