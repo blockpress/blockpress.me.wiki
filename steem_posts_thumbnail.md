@@ -5,4 +5,4 @@ By default, the containing div for each posts thumbnail image.  This class is si
 
 See also {[[steem_posts_img]]}.
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
