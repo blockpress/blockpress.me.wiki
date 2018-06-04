@@ -9,4 +9,4 @@ Their function is to make it easier for themes and palettes to work together and
 * enclosure2
 * enclosure3
 
-Back to [[Full generic classes reference]]
+Back to [[Developer reference]].
