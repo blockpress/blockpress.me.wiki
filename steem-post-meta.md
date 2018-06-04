@@ -5,4 +5,4 @@ In the default template, the containing div for the post meta data has this id a
 
 This can be used as a styling hook.
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
