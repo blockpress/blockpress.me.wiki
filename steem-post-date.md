@@ -5,4 +5,4 @@ The html with this id applied to it will have the post created date inserted int
 
 This can also be used as a styling hook.
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
