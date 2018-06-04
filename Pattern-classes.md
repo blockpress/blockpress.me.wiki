@@ -6,4 +6,4 @@ Patterns can be applied to any element with a background in order to overwrite i
 * pattern2
 * pattern3
 
-Back to [[Full generic classes reference]]
+Back to [[Developer reference]].
