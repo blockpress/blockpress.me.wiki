@@ -10,4 +10,4 @@
 * [[steem_posts_img]]
 * [[steem_posts_preview]]
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
