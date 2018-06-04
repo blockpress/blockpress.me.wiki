@@ -9,4 +9,4 @@ These posts are also assigned additional hooks of
 
 The former allows a theme creator to target certain categories of post with different style atttributes. The latter would allow the targetting of a very specific post.
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
