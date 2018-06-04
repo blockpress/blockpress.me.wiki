@@ -5,4 +5,4 @@ Can be applied to one html element in the template. The contents of this element
 
 This can also be used as a styling hook.
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
