@@ -10,4 +10,4 @@ The naming of these classes suggests an approximate size of the shadow (XS-extra
 * boxshadowS
 * boxshadowSX
 
-Back to [[Full generic classes reference]]
+Back to [[Developer reference]].
