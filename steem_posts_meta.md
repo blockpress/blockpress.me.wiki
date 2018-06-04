@@ -3,4 +3,4 @@
 
 By default, the containing div for each posts meta data.  This class is simply used as a styling hook.
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
