@@ -31,6 +31,12 @@ If you are a developer you might be interested to learn how you can develop cust
 
 * [[Modules]]
 
+# Reference
+
+For module, theme and palette creation, it is useful to know about the standard `id`, `class` and template placeholders. 
+
+* [[Developer reference]] 
+
 # Logo
 
 This page contains our logo png files ranging from 16px to 4000px. You can also read about the inspiration for the logo and its meaning. 
