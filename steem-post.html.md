@@ -11,4 +11,4 @@
 * [[steem-post-category]]
 * [[steem-post-permlink]]
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
