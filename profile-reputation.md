@@ -15,4 +15,4 @@ This is further rounded to the nearest whole number before it is inserted into t
 
 This id can also be used as a css hook for further styling by the theme creator.
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
