@@ -10,4 +10,4 @@ This can also be used as a styling hook.
 
 Additionally, the post authors username will replace this placeholder whereever it appears in the template. This enables the insertion of the username multiple times. 
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
