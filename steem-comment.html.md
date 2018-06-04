@@ -11,4 +11,4 @@
 * [[steem_comment_permlink]]
 * [[steem_comment_permlink_comments]]
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
