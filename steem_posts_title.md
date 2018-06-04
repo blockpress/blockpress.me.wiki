@@ -3,4 +3,4 @@
 
 This placeholder will be replaced with the posts title where ever it appears in the template.
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
