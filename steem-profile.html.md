@@ -8,4 +8,4 @@
 * [[steem-profile-location]]
 * [[steem-profile-website]]
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
