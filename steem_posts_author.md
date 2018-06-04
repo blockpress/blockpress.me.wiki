@@ -12,4 +12,4 @@ Which for a given post will be rendered as:
 
     <a href="javascript:getSteemProfile('antonchanning');">antonchanning</a>
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
