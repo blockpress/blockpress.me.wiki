@@ -5,4 +5,4 @@ This placeholder will be replaced with the url for the posts thumbnail image, wh
 
 See also class="[[steem_posts_thumbnail]]".
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
