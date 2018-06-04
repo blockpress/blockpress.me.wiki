@@ -7,4 +7,4 @@ Whilst this field exists in the default template, it is not yet supported in the
 
 This can be used as a styling hook.
 
-Back to [[Full-HTML-template-reference]]
+Back to [[Developer reference]].
