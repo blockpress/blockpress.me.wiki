@@ -11,8 +11,8 @@ We have generic classes that define regions with different colour combinations, 
 * [[Box shadow classes]] allow palettes to define different kinds of box shadow effects.
 * [[Menu classes]] define different kinds of menu.
 
-# The main template 
-### template.html
+# The main theme template 
+## theme_name.html
 Your html template will be used to replace the the contents of the html `body` tag on the page. Various reserved BlockPress `id` values mark not just standard theme elements, but also where javascript can modify contents. These include:
 * [[sitetitle]]
 * [[tagline]]
