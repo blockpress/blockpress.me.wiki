@@ -6,6 +6,6 @@ This class is styling hook for the span element containing the comment author's 
 
 # `{steem_comment_author}` 
 
-This placeholder will be replaced with the comment author's name. 
+This placeholder will be replaced with the comment author's user name. 
 
 Back to [[Developer reference]].
