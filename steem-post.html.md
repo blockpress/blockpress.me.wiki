@@ -10,5 +10,6 @@
 * [[steem-post-comments]]
 * [[steem-post-category]]
 * [[steem-post-permlink]]
+* [[steem-comments]]
 
 Back to [[Developer reference]].
