@@ -1,5 +1,5 @@
 # Generic classes
-BlockPress uses a set of generic class names as a means of ensuring compatibility between [[themes]] and [[palettes]]. A theme, instead of hard coding font and background colours, should use generic classes for different regions so that palettes can apply the correct colour styles. A theme can also declare its own styling for these generic classes, but should avoid hard coding colours.
+BlockPress uses a set of generic class names as a means of ensuring compatibility between [[themes]] and [[palettes|Colour palettes]]. A theme, instead of hard coding font and background colours, should use generic classes for different regions so that palettes can apply the correct colour styles. A theme can also declare its own styling for these generic classes, but should avoid hard coding colours.
 
 Module templates can also use these generic classes in their default templates, and indeed should to ensure they support palettes in their default state.
 
