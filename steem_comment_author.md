@@ -2,8 +2,10 @@
 
 **Applies to:** [[steem-comment.html]]
 
-This class applies to a span element containing a placeholder {steem_comment_author} which, with use of javascript, displays comment author's name. 
+This class is styling hook for the span element containing the comment author's name. 
 
-This class allows the theme and palette creators to give it a different style from [[steem_posts_date]].
+# `{steem_comment_author}` 
+
+This placeholder will be replaced with the comment author's name. 
 
 Back to [[Developer reference]].
