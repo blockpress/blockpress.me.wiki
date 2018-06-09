@@ -1,7 +1,7 @@
-# id="{steem_comment_permlink}"
+# {steem_comment_permlink}
 
 **Applies to:** [[steem-comment.html]]
 
-This id contains a placeholder {steem_comment_permlink} which gets replaced with steem comment id. 
+This placeholder {steem_comment_permlink} gets replaced with the id (aka permlink) of the steem comment. 
 
 Back to [[Developer reference]].
