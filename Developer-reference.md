@@ -1,30 +1,15 @@
-# List of current generic classes
+# Generic classes
+BlockPress uses a set of generic class names as a means of ensuring compatibility between [[themes]] and [[palettes]]. A theme, instead of hard coding font and background colours, should use generic classes for different regions so that palettes can apply the correct colour styles. A theme can also declare its own styling for these generic classes, but should avoid hard coding colours.
 
-* [[Enclosure classes]]
-* [[Pattern classes]]
-* [[Button classes]]
-* [[Box shadow classes]]
-* [[Menu classes]]
+Module templates can also use these generic classes in their default templates, and indeed should to ensure they support palettes in their default state.
 
-## Enclosure classes
-These classes are used to define background, font, text shadow and border colours of an element and can be applied to elements such as headers, sidebars footers or document body. 
+We have generic classes that define regions with different colour combinations, regions with patterned backgrounds, such as gradients or tiled background images, different kinds of button, different kinds of box shadow effects and different styles of menu.
 
-When combined with HTML tag, eg. '.enclosure1 h1{}', they can also give specific styles to these tags.
-
-## Pattern classes
-Patterns can be applied to any element with a background in order to overwrite its styles with gradients, textures, images etc. 
-
-## Button classes
-
-Button classes can be used with any element that acts like a button and do not have to be restricted to button HTML tags.
-
-## Box Shadow classes
-
-We decided to separate box shadow styles from enclosures so that theme creators can choose not to use them and still be able to apply pallets without conflicts. They can be applied to any element that needs to stand out and be more defined against its background.
-
-## Menu classes
-
-These classes allow the theme creator to individually style navigational elements as well as lists containing multiple links taking the user offsite, such as a social menu.
+* [[Enclosure classes]] define font, border and background colours.
+* [[Pattern classes]] define background patterns, such as background image tiles and gradient effects.
+* [[Button classes]] define different button styles.
+* [[Box shadow classes]] allow palettes to define different kinds of box shadow effects.
+* [[Menu classes]] define different kinds of menu.
 
 # The main template 
 ### template.html
