@@ -1,4 +1,4 @@
-### steem_comment.html
+### steem-comment.html
 
 * [[steem_comment]]
 * [[steem_comment_author]]
