@@ -15,7 +15,7 @@ Next comes a list of standard HTML classes. It's good to define them even if you
 
 ## Generic Classes
 
-This is the main bulk of your palette. Generic classes are assigned to different elements of theme HTML. If you are creating a palette for personal use only you might not need all of them. Defining all of the generic classes ensures that your palette is compatible with all official BlockPress themes and it's highly recommended for this reason. See [[Full Generic Classes Reference]] for further details.
+This is the main bulk of your palette. Generic classes are assigned to different elements of theme HTML. If you are creating a palette for personal use only you might not need all of them. Defining all of the generic classes ensures that your palette is compatible with all official BlockPress themes and it's highly recommended for this reason. See [[Developer reference]] for further details.
 
 ## Module Specific Styles
 
