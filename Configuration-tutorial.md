@@ -100,12 +100,12 @@ outside of your blockpress site.
 
 ## First page and menus
 BlockPress will not load any content when the page first loads unless you
-instruct it to. You do that by providing an object value to the `firstpage`
+instruct it to. You do that by providing a content object value to the `firstpage`
 property.
 
       "firstpage": {"type": "static", "args": ["content/default/welcome_to_blockpress.html"]},
 
-These same style objects appear in the menu array, only with the addition of a label:
+These same content objects appear in the menu array, only with the addition of a label:
 
       "menu": [
         {"label": "Home", "type": "static", "args": "content/default/welcome_to_blockpress.html"},
